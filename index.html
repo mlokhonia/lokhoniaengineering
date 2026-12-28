@@ -1,4 +1,4 @@
-ff<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -884,11 +884,11 @@ ff<!DOCTYPE html>
     <div class="projects-grid">
       <div class="card">
         <div class="project-image">
-          <img src="Biofuels Rendering 6.png" alt="Commercial plant concept" />
+          <img src="Oil Field.png" alt="CO₂ versus natural gas enhanced oil recovery assessment" />
         </div>
-        <h3>UC Berkeley Biodiesel Production Study</h3>
+        <h3>CO₂ vs. Natural Gas EOR Assessment</h3>
         <p>
-          Modeled a commercial-scale biodiesel plant and tested its economics against petroleum diesel. Aspen Plus simulations, PFDs/P&IDs, and sensitivity analysis identified the biggest drivers of project cost and feasibility, while a lifecycle carbon study quantified CO₂ emissions per gallon. Facility layouts were built out in SolidWorks and AutoCAD to support investor and technical review.
+          Compared CO₂ and natural gas injection strategies for enhanced oil recovery in North Dakota's Bakken, weighing technical performance against economic tradeoffs to support the engineering decision. Modeled a production pad layout in SolidWorks to visualize the field development.
         </p>
       </div>
 
@@ -908,25 +908,33 @@ ff<!DOCTYPE html>
         </div>
         <h3>Green Ammonia Techno-Economic Analysis</h3>
         <p>
-          Compared conventional Haber-Bosch ammonia production against a novel low-carbon alternative through parallel process simulation models. Commercial-scale techno-economic analysis weighed capital costs, operating costs, and competitiveness to determine where the low-carbon route can hold its own. 
+          Compared conventional Haber-Bosch ammonia production against a novel low-carbon alternative through parallel process simulation models. Commercial-scale techno-economic analysis weighed capital costs, operating costs, and competitiveness to determine where the low-carbon route can hold its own.
         </p>
       </div>
     </div>
 
     <div class="project-expand-container">
-      <button class="project-toggle" id="projectToggle" aria-label="Show more projects">+</button>
+      <button class="project-toggle" id="projectToggle" aria-label="Show more projects" aria-expanded="false" aria-controls="moreProjects">+</button>
     </div>
 
     <div class="projects-grid more-projects" id="moreProjects">
       <div class="card">
         <div class="project-image">
-          <img src="Oil Field.png" alt="CO2 vs Natural Gas EOR Assessment" />
+          <img src="Biofuels Rendering 6.png" alt="Commercial-scale UC Berkeley biodiesel plant concept" />
         </div>
-
-        <h3>CO₂ vs. Natural Gas EOR Assessment</h3>
-
+        <h3>UC Berkeley Biodiesel Production Study</h3>
         <p>
-          Compared CO₂ and natural gas injection strategies for enhanced oil recovery in North Dakota's Bakken, weighing technical performance against economic tradeoffs to support the engineering decision. Modeled a production pad layout in SolidWorks to visualize the field development.
+          Modeled a commercial-scale biodiesel plant and tested its economics against petroleum diesel. Aspen Plus simulations, PFDs/P&IDs, and sensitivity analysis identified the biggest drivers of project cost and feasibility, while a lifecycle carbon study quantified CO₂ emissions per gallon. Facility layouts were built out in SolidWorks and AutoCAD to support investor and technical review.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="project-image">
+          <img src="Japanese Refining Overview.png" alt="Japanese Refining Sector Overview report cover" />
+        </div>
+        <h3>Japanese Refining Sector Overview</h3>
+        <p>
+          Assessed Japan's petroleum refining industry, examining domestic refinery infrastructure, capacity trends, crude supply, and petroleum product demand. The study considered the sector's future direction and evaluated potential opportunities for Canadian refining and energy exports to serve the Japanese market.
         </p>
       </div>
     </div>
@@ -984,9 +992,11 @@ ff<!DOCTYPE html>
       if (moreProjects.classList.contains("show")) {
         projectToggle.textContent = "−";
         projectToggle.setAttribute("aria-label", "Hide additional projects");
+        projectToggle.setAttribute("aria-expanded", "true");
       } else {
         projectToggle.textContent = "+";
         projectToggle.setAttribute("aria-label", "Show more projects");
+        projectToggle.setAttribute("aria-expanded", "false");
       }
     });
   }
